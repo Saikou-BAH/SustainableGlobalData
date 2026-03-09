@@ -1,0 +1,32 @@
+# Environnements Python
+__pycache__/
+*.py[cod]
+.env
+.venv
+env/
+venv/
+
+# Conda
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Données
+data/raw/
+data/processed/
+
+# Images générées
+images/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
